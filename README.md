@@ -4,7 +4,7 @@
 [![rank](https://make.fun/badge/boost-x-daily-20261224-2000/hypek0/boost-makefun-x-sat/rank.svg)](https://make.fun/bounty/boost-x-daily-20261224-2000/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=boost-x-daily-20261224-2000)
 [![reward](https://make.fun/badge/boost-x-daily-20261224-2000/hypek0/boost-makefun-x-sat/reward.svg)](https://make.fun/bounty/boost-x-daily-20261224-2000?utm_source=github&utm_medium=readme&utm_campaign=boost-x-daily-20261224-2000)
 
-Three quote posts from @4ndreashl boosting make.fun's newest posts on X, listed in POSTS.json, copied to the output directory by main.ts.
+Four quote posts from @4ndreashl boosting make.fun's newest posts on X, listed in POSTS.json, copied to the output directory by main.ts.
 
 ## Run it
 
